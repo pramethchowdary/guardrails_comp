@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+.env
+.env.*
+!.env.example
+node_modules/
+frontend/dist/
+__pycache__/
+.venv/
+.vercel/
